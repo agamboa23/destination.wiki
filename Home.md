@@ -1,1 +1,1 @@
-Welcome to the destination wiki!
+Welcome to the DestiNation Wiki!
